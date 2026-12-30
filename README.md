@@ -64,9 +64,7 @@ ARMED / FLIGHT
  └── IMU collision detected → Immediate Disarm
 ```
 
-*(Note: Verify this matches your firmware's automatic cut-offs listed in the manual below.)*
 
----
 
 ## User Manual: Drona Controller
 
