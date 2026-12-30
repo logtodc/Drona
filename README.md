@@ -1,4 +1,4 @@
-# Intro to Drona Type 1
+# Project Drona Type 1
 
 A scratch-built 101.5 mm FR4 nano quadcopter engineered around an ESP32-C3 SuperMini, MPU6050 (a 6-axis IMU sensor), and 8520 coreless brushed DC motors, paired with a custom Progressive Web App (PWA) BLE flight controller hosted by this GitHub Page.
 
